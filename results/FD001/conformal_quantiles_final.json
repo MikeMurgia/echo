@@ -1,5 +1,5 @@
 {
-  "checkpoint": "results\\checkpoints\\transformer_FD001_tuned_seed1_best.pt",
+  "checkpoint": "results\\checkpoints\\transformer_FD001_tuned_seed3_best.pt",
   "subset": "FD001",
   "model": "transformer",
   "default_coverage": 0.9,
@@ -8,22 +8,22 @@
   "min_group": 30,
   "calibration_engines_total": 100,
   "calibration_windows": {
-    "early": 7538,
-    "mid": 2389,
-    "late": 269
+    "early": 7503,
+    "mid": 2402,
+    "late": 291
   },
   "calibration_engines": {
     "early": 100,
-    "mid": 69,
-    "late": 25
+    "mid": 72,
+    "late": 26
   },
   "levels": {
     "0.8": {
-      "q_global": 15.236083984375,
+      "q_global": 15.413482666015625,
       "q_stage": {
-        "early": 12.906898498535156,
-        "mid": 23.39118194580078,
-        "late": 5.231649398803711
+        "early": 14.653350830078125,
+        "mid": 22.67499542236328,
+        "late": 5.462408065795898
       },
       "stage_fallback_to_global": {
         "early": false,
@@ -32,11 +32,11 @@
       }
     },
     "0.9": {
-      "q_global": 23.229965209960938,
+      "q_global": 20.94903564453125,
       "q_stage": {
-        "early": 20.186317443847656,
-        "mid": 31.130409240722656,
-        "late": 6.991998672485352
+        "early": 17.95098114013672,
+        "mid": 30.501487731933594,
+        "late": 7.554140090942383
       },
       "stage_fallback_to_global": {
         "early": false,
@@ -45,11 +45,11 @@
       }
     },
     "0.95": {
-      "q_global": 30.04981231689453,
+      "q_global": 27.976760864257812,
       "q_stage": {
-        "early": 26.19530487060547,
-        "mid": 37.21167755126953,
-        "late": 9.268434524536133
+        "early": 22.713050842285156,
+        "mid": 38.610328674316406,
+        "late": 9.609613418579102
       },
       "stage_fallback_to_global": {
         "early": false,
