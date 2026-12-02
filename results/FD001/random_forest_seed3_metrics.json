@@ -6,10 +6,10 @@
   "val_rmse": 19.314940242734085,
   "val_nasa_score": 48137.58258771011,
   "test_rmse_capped": 19.123649502524543,
-  "test_nasa_score_capped": 1798.6640319375717,
-  "train_seconds": 13.025999307632446,
+  "test_nasa_score_capped": 1798.6640319375708,
+  "train_seconds": 15.554401397705078,
   "window_size": 30,
   "stride": 1,
-  "test_rmse_raw": 20.212603390553625,
-  "test_nasa_score_raw": 1846.3475587039813
+  "test_rmse_raw": 20.212603390553628,
+  "test_nasa_score_raw": 1846.347558703981
 }

@@ -1,16 +1,16 @@
 {
-  "checkpoint": "results\\checkpoints\\transformer_FD001_tuned_seed1_best.pt",
+  "checkpoint": "results\\checkpoints\\transformer_FD001_tuned_seed3_best.pt",
   "subset": "FD001",
   "model": "transformer",
   "coverage": 0.9,
   "early_rul": 100.0,
   "late_rul": 30.0,
   "min_group": 30,
-  "q_global": 24.340003967285156,
+  "q_global": 22.07849884033203,
   "q_stage": {
-    "early": 20.494728088378906,
-    "mid": 34.89098358154297,
-    "late": 6.646032333374023
+    "early": 17.99279022216797,
+    "mid": 34.704872131347656,
+    "late": 7.454150199890137
   },
   "stage_fallback_to_global": {
     "early": false,
@@ -18,9 +18,9 @@
     "late": false
   },
   "calibration_windows": {
-    "early": 3726,
-    "mid": 1229,
-    "late": 131
+    "early": 3707,
+    "mid": 1240,
+    "late": 139
   },
   "calibration_engines": {
     "early": 50,

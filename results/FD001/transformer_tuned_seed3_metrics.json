@@ -11,7 +11,7 @@
   "test_rmse_capped": 13.64844036102295,
   "test_nasa_score_capped": 296.6124572753906,
   "n_params": 103169,
-  "train_seconds": 14.118892908096313,
+  "train_seconds": 22.228049993515015,
   "window_size": 30,
   "d_model": 64,
   "layers": 2,

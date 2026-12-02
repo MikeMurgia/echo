@@ -4,12 +4,12 @@
   "subset": "FD001",
   "seed": 2,
   "val_rmse": 18.7844976606295,
-  "val_nasa_score": 43946.921163502964,
-  "test_rmse_capped": 17.246541166868013,
-  "test_nasa_score_capped": 850.7952059213127,
-  "train_seconds": 11.983564138412476,
+  "val_nasa_score": 43946.92116350296,
+  "test_rmse_capped": 17.246541166868017,
+  "test_nasa_score_capped": 850.7952059213133,
+  "train_seconds": 14.867501497268677,
   "window_size": 30,
   "stride": 1,
-  "test_rmse_raw": 18.212614145118614,
-  "test_nasa_score_raw": 882.0839398789277
+  "test_rmse_raw": 18.21261414511862,
+  "test_nasa_score_raw": 882.0839398789284
 }

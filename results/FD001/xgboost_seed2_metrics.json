@@ -7,7 +7,7 @@
   "val_nasa_score": 35988.921875,
   "test_rmse_capped": 16.58479118347168,
   "test_nasa_score_capped": 654.4220581054688,
-  "train_seconds": 2.8548595905303955,
+  "train_seconds": 4.696426868438721,
   "window_size": 30,
   "stride": 1,
   "test_rmse_raw": 17.745080947875977,
